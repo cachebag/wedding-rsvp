@@ -90,6 +90,7 @@ const translations = {
     mexicoHero: "Hacienda Cantalagua",
     navMenuOpen: "Menu",
     navMenuClose: "Close",
+    navPhotos: "Photos",
     rsvpClosedTitle: "RSVPs are closed",
     rsvpClosedBody:
       "We're no longer taking RSVPs online. If your plans have changed, please reach out to us directly.",
@@ -185,6 +186,7 @@ const translations = {
     mexicoHero: "Hacienda Cantalagua",
     navMenuOpen: "Menú",
     navMenuClose: "Cerrar",
+    navPhotos: "Fotos",
     rsvpClosedTitle: "Confirmaciones cerradas",
     rsvpClosedBody:
       "Ya no estamos recibiendo confirmaciones en línea. Si tus planes cambiaron, por favor contáctanos directamente.",

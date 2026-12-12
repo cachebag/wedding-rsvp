@@ -106,6 +106,8 @@ export function EventRouteSync() {
     } else if (pathname === "/mi") {
       setScope("auburn");
       setEvent("auburn");
+    } else if (pathname === "/photos") {
+      setEvent("auburn");
     } else if (pathname === "/mx") {
       setScope("mexico");
       setEvent("mexico");
