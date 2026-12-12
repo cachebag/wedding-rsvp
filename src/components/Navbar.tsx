@@ -3,7 +3,14 @@ import { NavLink, useLocation } from "react-router-dom";
 import { useEvent } from "@/lib/event-context";
 import { ts, type TranslationKey } from "@/lib/i18n";
 
-const subLinks: { to: string; labelKey: TranslationKey }[] = [
+type SubLink = { to: string; labelKey: TranslationKey };
+
+const auburnLinks: SubLink[] = [
+  { to: "/photos", labelKey: "navPhotos" },
+  { to: "/registry", labelKey: "navRegistry" },
+];
+
+const mexicoLinks: SubLink[] = [
   { to: "/schedule", labelKey: "navSchedule" },
   { to: "/gallery", labelKey: "navGallery" },
   { to: "/registry", labelKey: "navRegistry" },
@@ -51,8 +58,11 @@ export default function Navbar() {
 
   const navLinks = [
     { to: homePath, label: ts(l, "navHome"), isHomeLink: true },
-    ...subLinks.map(({ to, labelKey }) => ({ to, label: ts(l, labelKey), isHomeLink: false })),
-    { to: isMexico ? "/rsvp-mexico" : "/rsvp", label: ts(l, "rsvp"), isHomeLink: false },
+    ...(isMexico ? mexicoLinks : auburnLinks).map(({ to, labelKey }) => ({
+      to,
+      label: ts(l, labelKey),
+      isHomeLink: false,
+    })),
   ];
 
   const linkClass = (active: boolean) =>
