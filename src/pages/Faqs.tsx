@@ -6,7 +6,6 @@ type FaqEntry = { q: TranslationKey; a: TranslationKey; rooms?: boolean };
 
 const auburnFaqs: FaqEntry[] = [
   { q: "faqArrivalQ", a: "faqArrivalA" },
-  { q: "faqRsvpQ", a: "faqRsvpA" },
   { q: "faqLocationQ", a: "faqLocationA" },
   { q: "faqDressQ", a: "faqDressA" },
   { q: "faqPlusOneQ", a: "faqPlusOneA" },
@@ -19,7 +18,6 @@ const mexicoFaqs: FaqEntry[] = [
   { q: "mxFaqTransportQ", a: "mxFaqTransportA" },
   { q: "mxFaqStayQ", a: "mxFaqStayA" },
   { q: "mxFaqRoomsQ", a: "mxFaqRoomsIntro", rooms: true },
-  { q: "mxFaqRsvpQ", a: "mxFaqRsvpA" },
   { q: "mxFaqGuestsQ", a: "mxFaqGuestsA" },
   { q: "mxFaqVenueQ", a: "mxFaqVenueA" },
 ];

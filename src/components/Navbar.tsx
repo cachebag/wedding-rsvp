@@ -52,7 +52,6 @@ export default function Navbar() {
   const navLinks = [
     { to: homePath, label: ts(l, "navHome"), isHomeLink: true },
     ...subLinks.map(({ to, labelKey }) => ({ to, label: ts(l, labelKey), isHomeLink: false })),
-    { to: isMexico ? "/rsvp-mexico" : "/rsvp", label: ts(l, "rsvp"), isHomeLink: false },
   ];
 
   const linkClass = (active: boolean) =>

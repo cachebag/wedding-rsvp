@@ -5,8 +5,7 @@ import Schedule from "@/pages/Schedule";
 import Registry from "@/pages/Registry";
 import Faqs from "@/pages/Faqs";
 import Gallery from "@/pages/Gallery";
-import Rsvp from "@/pages/Rsvp";
-import RsvpMexico from "@/pages/RsvpMexico";
+import RsvpClosed from "@/pages/RsvpClosed";
 import Dashboard from "@/pages/Dashboard";
 
 export default function App() {
@@ -20,8 +19,8 @@ export default function App() {
         <Route path="registry" element={<Registry />} />
         <Route path="gallery" element={<Gallery />} />
         <Route path="faqs" element={<Faqs />} />
-        <Route path="rsvp" element={<Rsvp />} />
-        <Route path="rsvp-mexico" element={<RsvpMexico />} />
+        <Route path="rsvp" element={<RsvpClosed />} />
+        <Route path="rsvp-mexico" element={<RsvpClosed />} />
         <Route path="dashboard" element={<Dashboard />} />
       </Route>
     </Routes>

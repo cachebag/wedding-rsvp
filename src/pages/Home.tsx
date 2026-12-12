@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import Countdown from "@/components/Countdown";
 import { useEvent } from "@/lib/event-context";
 import { ts } from "@/lib/i18n";
@@ -72,12 +71,6 @@ function AuburnHome() {
           Auburn Hills, MI
         </p>
         <Countdown />
-        <Link
-          to="/rsvp"
-          className="mt-4 inline-block bg-black text-white text-sm md:text-base tracking-widest uppercase px-16 py-4 rounded-sm hover:bg-neutral-800 transition-colors"
-        >
-          RSVP
-        </Link>
       </section>
 
       <section className="flex justify-center px-6 pb-20 md:pb-28">
@@ -161,12 +154,9 @@ function MexicoHome() {
           {ts(locale, "location")}
         </p>
         <Countdown targetDate={MEXICO_DATE} className="text-stone-700" />
-        <Link
-          to="/rsvp-mexico"
-          className="mt-4 inline-block bg-amber-900 text-white text-sm md:text-base tracking-widest uppercase px-16 py-4 rounded-sm hover:bg-amber-800 transition-colors"
-        >
-          {ts(locale, "rsvp")}
-        </Link>
+        <p className="mt-4 text-sm tracking-[0.2em] uppercase text-amber-700">
+          {ts(locale, "rsvpClosedTitle")}
+        </p>
       </section>
 
       <section className="max-w-2xl mx-auto px-6 pb-16 md:pb-24">
