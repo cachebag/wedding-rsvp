@@ -6,10 +6,8 @@ import { ts, type TranslationKey } from "@/lib/i18n";
 type SubLink = { to: string; labelKey: TranslationKey };
 
 const auburnLinks: SubLink[] = [
-  { to: "/schedule", labelKey: "navSchedule" },
   { to: "/photos", labelKey: "navPhotos" },
   { to: "/registry", labelKey: "navRegistry" },
-  { to: "/faqs", labelKey: "navFaqs" },
 ];
 
 const mexicoLinks: SubLink[] = [

@@ -18,13 +18,11 @@ function calcTimeLeft(target: Date): TimeLeft {
 }
 
 interface CountdownProps {
-  targetDate?: Date;
+  targetDate: Date;
   className?: string;
 }
 
-const AUBURN_DATE = new Date("2026-11-21T16:00:00-05:00");
-
-export default function Countdown({ targetDate = AUBURN_DATE, className = "" }: CountdownProps) {
+export default function Countdown({ targetDate, className = "" }: CountdownProps) {
   const calc = useCallback(() => calcTimeLeft(targetDate), [targetDate]);
   const [time, setTime] = useState(calc);
 
